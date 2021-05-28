@@ -11,3 +11,19 @@ This can happen if the delay between requests to the INARA website is too short.
 You can check if that is the case for you by going to the [INARA website](https://inara.cz/) in your browser and verifying if you are blocked out.
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
+
+## 999
+#### Description
+An `FXMLLoader` was unable to load a part of the GUI.
+#### Reason
+**This happens when the different parts of the GUI can't get loaded.** There `FXMLLoaders` that could cause this problem are located in:
+- [`MainWindow`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Main.java)
+- [`ProgramInfo`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/ProgramInfo.java)
+- [`Interaction`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Interaction.java)
+- [`Filters`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Filters.java)
+- [`Datastorage`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Datastorage.java)
+- [`Results`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Results.java)
+- [`Commodity`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Commodity.java)
+- [`Station`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Station.java)
+#### Solution
+Please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
