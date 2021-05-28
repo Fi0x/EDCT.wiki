@@ -1,1 +1,2 @@
-Welcome to the EDCT wiki!
+# Welcome to the EDCT wiki!
+**If you encountered an error code and want to know what it means, visit the [error-page](https://github.com/Fi0x/EDCT/wiki/Errors)**
