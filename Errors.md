@@ -12,6 +12,16 @@ You can check if that is the case for you by going to the [INARA website](https:
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
 
+## 997
+#### Description
+This code gets logged when an error occurred while creating a file or directory.
+#### Reason
+**A file in the program directory or the directory itself could not be created.**
+This might be caused by some permission settings on your computer.
+#### Solution
+- Try to start the program with administrator permissions.
+- Please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
+
 ## 998
 #### Description
 This code stands for a failed database-connection.
