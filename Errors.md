@@ -18,7 +18,7 @@ This error indicates a connection issue. The client will wait a bit before the n
 #### Reason
 Your coumputer might not have an internet-connection.
 #### Solution
-Find out if you can access any other website. If not, please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
+Find out if you can access any other website. If you have access to other websites, please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
 
 ## 996
 #### Description
