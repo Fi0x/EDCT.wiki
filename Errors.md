@@ -12,6 +12,14 @@ You can check if that is the case for you by going to the [INARA website](https:
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
 
+## 995
+#### Description
+This error indicates a connection issue. The client will wait a bit before the next HTTP request and then try again.
+#### Reason
+Your coumputer might not have an internet-connection.
+#### Solution
+Find out if you can access any other website. If not, please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
+
 ## 996
 #### Description
 The logger could not write an entry to the log-file.
