@@ -11,7 +11,36 @@ This text-field only accepts numbers. If a station that sells a commodity has a 
 - **Odyssey stations**: If this box is checked, markets of stations that only exist in odyssey are shown in the results
 
 ## Buttons
+### Web-calls
+- **Error button**: Displays the last error that occured and opens a browser page with an explanation of that error. Is only visible after an error
+- **Report a bug**: Opens the [GitHub issue page](https://github.com/Fi0x/EDCT/issues). Please add your version number to any report you make
+- **Get new version**: Opens the [GitHub release page](https://github.com/Fi0x/EDCT/releases). Is only visible when a new version is available
+
+### Control
+- **Reload Trades**: Updates the results. **Does not make any web-requests**
+- **Previous Commodity**: Displays trade results for the previous commodity. The max-profit of that commodity is higher than the current one
+- **Next Commodity**: Displays trade results for the next commodity. This commodity has a lower max-profit than the current one
+- **Previous / Next Station**: Displays another station that sells / buys the current commodity. Stations are ordered by profit
 
 ## Results
+### Commodity
+At the top of the result area are the commodity information and controls. The buttons can be used to switch to another commodity. The displayed information shows the name of the current commodity and the profit that can be made when traded through the stations displayed below. Here you can also find the distance between these stations.
+
+### Stations
+There are two spots for station information. One at the left that sells the commodity and one at the right that buys it. At the bottom you can change the stations individually if you don't like one. Displayed in the station areas is also the system and station name, what type of a station it is, what the largest landing pad size is, how much the commodity costs and how much supply / demand the station has and also how old the information about this station is.
 
 # Background logic
+**This section is only for those who are interested in the technical details of this tool. If you only want to use it, the sections above should give you plenty of information**
+
+## INARA
+When the tool is first started it has an empty database. To fill that database with relevant trade information, the tool makes multiple requests to the [INARA website](https://inara.cz/) and stores the results locally. Each request provides either buy or sell information for a single commodity. Since there are currently 231 commodities, the tool makes 462 requests at the first launch. These requests get delayed for 250ms after each commodity, so it takes at least 1 minute to finish this step.
+
+INARA also provides the commodity IDs and names that are being used in the database.
+
+To keep the local database up-to-date, it is not enough to use EDDN, because you only get updates while you run your application. To solve this issue, a thread in the background downloads trade data from INARA each 10-15 seconds. The commodity that gets updated is always the most outdated one. In addition to these updates INARA is also used to get detailed station information for the trades that are received over EDDN.
+
+## EDDN
+An EDDN connection is opened as soon as the INARA initialization is complete. This provides the newest commodity information by receiving messages from players that are currently docked at stations. To store the information correctly in the local database, an INARA call is made to get details for the station, like landing pad size and station type.
+
+## Local Database
+The local database is used to provide quicker results to the user. It stores data from INARA and whenever EDDN provides new information.
