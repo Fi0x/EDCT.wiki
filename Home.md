@@ -3,6 +3,8 @@
 
 **If you are interested in how this tool works, visit [this page](https://github.com/Fi0x/EDCT/wiki/How-it-works)**
 
+**If you want to report a bug or make a feature request, please do this on the [issues-page](https://github.com/Fi0x/EDCT/issues)**
+
 ## What this tool does
 This program is a tool for Elite: Dangerous. It helps players to find profitable trade routes very quickly.
 
