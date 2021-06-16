@@ -33,7 +33,7 @@ There are two spots for station information. One at the left that sells the comm
 **This section is only for those who are interested in the technical details of this tool. If you only want to use it, the sections above should give you plenty of information**
 
 ## INARA
-When the tool is first started it has an empty database. To fill that database with relevant trade information, the tool makes multiple requests to the [INARA website](https://inara.cz/) and stores the results locally. Each request provides either buy or sell information for a single commodity. Since there are currently 231 commodities, the tool makes 462 requests at the first launch. These requests get delayed for 250ms after each commodity, so it takes at least 1 minute to finish this step.
+When the tool is first started it has an empty database. To fill that database with relevant trade information, the tool makes multiple requests to the [INARA website](https://inara.cz/) and stores the results locally. Each request provides either buy or sell information for a single commodity. Since there are currently 231 commodities, the tool makes 462 requests at the first launch. These requests get delayed for 250ms after each commodity, so it takes at least 1 minute to finish this step (_Usually it takes 5-10 minutes_). **Don't worry, this initialization is only required on the first launch**
 
 INARA also provides the commodity IDs and names that are being used in the database.
 
