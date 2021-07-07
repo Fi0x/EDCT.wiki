@@ -12,15 +12,23 @@ You can check if that is the case for you by going to the [INARA website](https:
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
 
+## 993
+#### Description
+This error appears in the log files when the tool could not access the local database.
+#### Reason
+The local database is locked. This usually happens if multiple threads try to access the database at the same time.
+#### Solution
+This should have been solved in version 1.2.6.5, so if you see this error, please report it [here](https://github.com/Fi0x/EDCT/issues/new/choose)
+
 ## 994
 #### Description
 This error appears in the log files when the local database encounters an exception.
 #### Reason
-Either the local database is locked, the tool has no access to the local database-file or a SQL statement has a syntax error
+- The tool has no access to the local database-file
+- A SQL statement has a syntax error
 #### Solution
-The locked database is caused by a programming error and will be fixed soon.
-If the access to the database-file is restricted, try to run the program as an admin-user.
-The exceptions that are caused by SQL-syntax errors should be no problem and you can ignore them.
+- If the access to the database-file is restricted, try to run the program as an admin-user.
+- The exceptions that are caused by SQL-syntax errors should be no problem and you can ignore them.
 
 ## 995
 #### Description
