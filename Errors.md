@@ -14,27 +14,26 @@ Wait a while, each request you make during your blocked out time resets the time
 
 ## 993
 #### Description
-This error appears in the log files when the tool could not access the local database.
+This error appears when the tool could not access the local database because the database-file was locked.
 #### Reason
-The local database is locked. This usually happens if multiple threads try to access the database at the same time.
+This usually happens if multiple threads or programs try to access the database at the same time, like when you start multiple instances of the tool.
 #### Solution
-This should have been solved in version 1.2.6.5, so if you see this error, please report it [here](https://github.com/Fi0x/EDCT/issues/new/choose)
+- Make sure you have only ONE instance of the tool running
+- If this error still occurs, please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose)
 
 ## 994
 #### Description
 This error appears in the log files when the local database encounters an exception.
 #### Reason
-- The tool has no access to the local database-file
 - A SQL statement has a syntax error
 #### Solution
-- If the access to the database-file is restricted, try to run the program as an admin-user.
 - The exceptions that are caused by SQL-syntax errors should be no problem and you can ignore them.
 
 ## 995
 #### Description
 This error indicates a connection issue. The client will wait a bit before the next HTTP request and then try again.
 #### Reason
-Your coumputer might not have an internet-connection.
+Your computer might not have an internet-connection.
 #### Solution
 Find out if you can access any other website. If you have access to other websites, please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
 
