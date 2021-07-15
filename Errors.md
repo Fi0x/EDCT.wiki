@@ -12,6 +12,14 @@ You can check if that is the case for you by going to the [INARA website](https:
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
 
+## 992
+#### Description
+This error indicates that something went wrong when opening a file.
+#### Reason
+When the program fails to open a file in another program, this error appears. This happens when the program tries to open a website in your browser or a text-file in the editor.
+#### Solution
+Please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
+
 ## 993
 #### Description
 This error appears when the tool could not access the local database because the database-file was locked.
