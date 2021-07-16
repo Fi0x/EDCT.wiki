@@ -10,6 +10,9 @@ This text-field only accepts numbers. If a station that sells a commodity has a 
 - **0 demand**:  If this box is checked, markets with 0 demand are shown in the results
 - **Odyssey stations**: If this box is checked, markets of stations that only exist in odyssey are shown in the results
 
+### Min gal.Avg.
+This text-field only accepts numbers. If a commodity has a lower galactic average price than the number you entered, it won't be displayed as a result. This is useful if you want to set higher trade prices on your carrier, since you can only select prices from 5%-1000% of the galactic average.
+
 ## Buttons
 ### Web-calls
 - **Error button**: Displays the last error that occured and opens a browser page with an explanation of that error. Is only visible after an error
