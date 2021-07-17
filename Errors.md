@@ -12,6 +12,15 @@ You can check if that is the case for you by going to the [INARA website](https:
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
 
+## 991
+#### Description
+This error means that a commodity name was not recognized by the tool.
+#### Reason
+When EDDN provides a name that is not known to the tool, this error appears
+#### Solution
+- Don't worry, this usually does not affect you in any way, it only means that there is a new commodity in the game that the tool doesn't know about.
+- If you want you can report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
+
 ## 992
 #### Description
 This error indicates that something went wrong when opening a file.
