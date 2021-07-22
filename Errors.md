@@ -88,13 +88,13 @@ This might be because of some permission issues on your computer.
 An `FXMLLoader` was unable to load a part of the GUI.
 #### Reason
 **This happens when the different parts of the GUI can't get loaded.** There `FXMLLoaders` that could cause this problem are located in:
-- [`MainWindow`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Main.java)
-- [`ProgramInfo`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/ProgramInfo.java)
-- [`Interaction`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Interaction.java)
-- [`Filters`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Filters.java)
-- [`Datastorage`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Datastorage.java)
-- [`Results`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Results.java)
-- [`Commodity`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Commodity.java)
-- [`Station`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/controller/Station.java)
+- [`MainWindow`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Main.java)
+- [`ProgramInfo`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/ProgramInfo.java)
+- [`Interaction`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Interaction.java)
+- [`Filters`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Filters.java)
+- [`Datastorage`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Datastorage.java)
+- [`Results`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Results.java)
+- [`Commodity`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Commodity.java)
+- [`Station`](https://github.com/Fi0x/EDCT/blob/master/src/main/java/com/fi0x/edct/gui/controller/Station.java)
 #### Solution
 Please report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
