@@ -12,6 +12,15 @@ You can check if that is the case for you by going to the [INARA website](https:
 #### Solution
 Wait a while, each request you make during your blocked out time resets the timer, so be patient. (This might take 1-6 hours)
 
+## 990
+#### Description
+This error means that the tool had some trouble with the windows-registry.
+#### Reason
+The tool needs to access a registry-key to get the userID for Mixpanel events.
+#### Solution
+- Don't worry, this usually does not affect you in any way, it only means that my user-statistics are wrong.
+- If you want you can report this issue [here](https://github.com/Fi0x/EDCT/issues/new/choose).
+
 ## 991
 #### Description
 This error means that a commodity name was not recognized by the tool.
